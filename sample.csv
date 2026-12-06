@@ -1,0 +1,51 @@
+company_name,domain,adoption_status,domain_authority,country,hiring_status,source_url
+HubSpot Sub Processors Page,hubspot.com,Uses Stripe only,76,United States,Not hiring,https://legal.hubspot.com/sub-processors-page
+HackerOne,hackerone.com,Uses Stripe only,69,United States,Not hiring,https://www.hackerone.com/terms/subprocessors
+Redis,redis.io,Uses Stripe only,68,United States,Not hiring,https://redis.io/legal/subprocessors/
+Smartsheet,smartsheet.com,Uses Stripe only,67,United States,Not hiring,https://jp.smartsheet.com/legal/subprocessors
+Workable,workable.com,Uses Stripe only,65,Nigeria,Hiring (181 open roles),https://www.workable.com/subprocessors
+Ahrefs,ahrefs.com,Uses Stripe only,65,Singapore,Not hiring,https://ahrefs.com/legal/subprocessors-list
+Perplexity AI,perplexity.ai,Uses Stripe only,65,United States,Not hiring,https://trust.perplexity.ai/subprocessors
+Zoom,zoom.com,Uses Stripe only,65,United States,Not hiring,https://www.zoom.com/en/trust/subprocessors/?cms_guid=false
+Elastic,elastic.co,Uses Stripe only,64,United States,Hiring (285 open roles),https://www.elastic.co/agreements/external_subprocessors
+ClickUp,clickup.com,Uses Stripe only,64,United States,Not hiring,https://clickup.com/terms/dpa/subprocessors
+DigitalOcean,digitalocean.com,Uses Stripe only,64,Global,Not hiring,https://www.digitalocean.com/trust/subprocessors
+LangChain,langchain.com,Uses Stripe only,64,United States,Not hiring,https://trust.langchain.com/subprocessors
+Anthropic,anthropic.com,Uses Stripe only,63,Global,Not hiring,https://trust.anthropic.com/subprocessors
+Cvent,cvent.com,Uses Stripe only,63,United States,Not hiring,https://www.cvent.com/en/gdpr/cvents-affiliates-and-subprocessors
+Flipsnack,flipsnack.com,Uses Stripe only,63,United States,Not hiring,https://legal.flipsnack.com/flipsnack-sub-processors
+beehiiv,beehiiv.com,Uses Stripe only,62,United States,Hiring (1 open roles),https://subprocessors.beehiiv.com/sub-processor-list
+Hemingwayapp,hemingwayapp.com,Uses Stripe only,62,United States,Not hiring,https://hemingwayapp.com/legal/subprocessor-list
+Meltwater,meltwater.com,Uses Stripe only,62,Germany,Not hiring,https://www.meltwater.com/en/privacy/subprocessors
+Prezi,prezi.com,Uses Both,62,United States,Not hiring,https://prezi.com/legal/subprocessors/
+TaxJar,taxjar.com,Uses Stripe only,62,United States,Not hiring,https://www.taxjar.com/privacy/subprocessors
+Hackerrank,hackerrank.com,Uses Stripe only,61,Global,Not hiring,https://appetize.hackerrank.com/subprocessors
+Luma,luma.com,Uses Stripe only,61,United States,Not hiring,https://luma.com/subprocessors
+ElevenLabs,elevenlabs.io,Uses Stripe only,60,Global,Not hiring,https://compliance.elevenlabs.io/subprocessors
+Graphql,graphql.org,Uses Stripe only,60,United States,Not hiring,https://lists.foundation.graphql.org/static/subprocessors
+Mistral AI,mistral.ai,Uses Stripe only,60,Germany,Not hiring,https://trust.mistral.ai/subprocessors
+MongoDB,mongodb.com,Uses Stripe only,60,United States,Not hiring,https://www.mongodb.com/products/platform/trust/subprocessors
+SocialPilot,socialpilot.co,Uses Stripe only,60,Colombia,Not hiring,https://www.socialpilot.co/data-subprocessors
+Thinkific,thinkific.com,Uses Stripe only,60,United States,Not hiring,https://www.thinkific.com/thinkificsubprocessors/
+Xero,xero.com,Uses Stripe only,60,Global,Not hiring,https://www.xero.com/ca/legal/xero-subprocessors/
+Be My Eyes,bemyeyes.com,Uses Stripe only,59,United States,Not hiring,https://trust.bemyeyes.com/subprocessors
+BrowserStack,browserstack.com,Uses Stripe only,59,Ireland,Not hiring,https://www.browserstack.com/sub-processors
+Crowdcast,crowdcast.io,Uses Stripe only,59,United States,Not hiring,https://www.crowdcast.io/subprocessors
+Donorbox,donorbox.org,Uses Stripe only,59,Global,Not hiring,https://trust.donorbox.org/subprocessors
+Hubstaff,hubstaff.com,Uses Stripe only,59,United States,Not hiring,https://trust.hubstaff.com/subprocessors
+tawk.to,tawk.to,Uses Stripe only,59,United States,Not hiring,https://www.tawk.to/data-protection/sub-processors/
+ThingLink,thinglink.com,Uses Stripe only,59,Global,Not hiring,https://www.thinglink.com/en/subprocessors
+Yesware,yesware.com,Uses Stripe only,59,Global,Not hiring,https://www.yesware.com/sub-processors/
+Lightspeed,lightspeedhq.com,Uses Both,58,Canada,Hiring (54 open roles),https://www.lightspeedhq.com/legal/subprocessors/
+Balsamiq,balsamiq.com,Uses Stripe only,58,United States,Not hiring,https://balsamiq.com/legal/subprocessors/
+Cision GDPR,cision.com,Uses Stripe only,58,European Union,Not hiring,https://privacy.cision.com/Sub-Processors
+CodeSignal,codesignal.com,Uses Stripe only,58,United States,Not hiring,https://trust.codesignal.com/subprocessors
+Dashlane,dashlane.com,Uses Stripe only,58,Germany,Not hiring,https://www.dashlane.com/privacy/subprocessors
+Descript,descript.com,Uses Stripe only,58,United States,Not hiring,https://www.descript.com/subprocessors
+Otter.ai,otter.ai,Uses Stripe only,58,United States,Not hiring,https://otter.ai/subprocessors
+Replit,replit.com,Uses Stripe only,58,United States,Not hiring,https://replit.com/subprocessors
+Sellfy,sellfy.com,Uses Stripe only,58,Global,Not hiring,https://sellfy.com/privacy/sub-processors/
+Snyk,snyk.io,Uses Stripe only,58,United States,Not hiring,https://snyk.io/policies/subprocessors/
+SpaceX Super Intelligence,x.ai,Uses Stripe only,58,United States,Not hiring,https://spacexsi.com/legal/subprocessor-list
+Tryinteract,tryinteract.com,Uses Stripe only,58,United States,Not hiring,https://www.tryinteract.com/subprocessors/
+Veed,veed.io,Uses Stripe only,58,United Kingdom,Not hiring,https://trust.veed.io/subprocessors
